@@ -72,6 +72,7 @@ Every error returns `{"ok":false,"error":"...","code":...}`.
 - [`examples/send.js`](examples/send.js): Node.js 18+ (built-in fetch)
 - [`examples/send.py`](examples/send.py): Python (requests)
 - [`examples/otp.js`](examples/otp.js): Node.js OTP generate and send
+- [`examples/otp-verify.php`](examples/otp-verify.php): PHP complete OTP flow (send the code, then verify it with expiry and attempt limits) | كود تحقق OTP كامل بـ PHP
 - [`examples/curl.sh`](examples/curl.sh): curl
 
 All examples read the key from the `SMS4VIP_KEY` environment variable. Never commit your key.
